@@ -1,0 +1,9 @@
+*📄 2. requirements.txt**
+```txt
+gradio==4.29.0
+python-dotenv
+sentence-transformers
+PyPDF2
+python-docx
+pandas
+google-generativeai
